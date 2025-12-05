@@ -1,0 +1,5 @@
+loguru
+sauron-base
+pydantic
+pydantic-settings
+numpy
